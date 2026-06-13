@@ -1,0 +1,8 @@
+{
+    "name": "ntfy",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Plugin ntfy pour A.V.A.T.A.R — notifications push sur iPhone",
+    "author": "nezumi",
+    "license": "MIT"
+}

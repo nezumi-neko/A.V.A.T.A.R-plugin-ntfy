@@ -1,0 +1,7 @@
+{
+    "message": {
+        "sent":   "Notification envoyée.",
+        "testOk": "Le test de notification a réussi. Vérifie ton iPhone.",
+        "error":  "Impossible d'envoyer la notification. Vérifie la configuration ntfy."
+    }
+}

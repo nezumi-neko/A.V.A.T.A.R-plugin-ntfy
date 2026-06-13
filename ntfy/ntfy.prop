@@ -1,0 +1,31 @@
+{
+	"modules":{
+		"ntfy":{
+			"version":"1.2",
+			"name":"ntfy",
+			"description":"Notifications push via ntfy.sh",
+			"active":true,
+			"nlpPosition":3,
+			"server":"https://ntfy.sh",
+			"topic":"MON-TOPIC-AVATAR",
+			"token":"",
+			"defaultTitle":"Avatar",
+			"defaultTags":[],
+			"defaultClick":"",
+			"allowSelfSigned":false,
+			"skipWhenPresent":true,
+			"phoneLabel":"Iphone de David",
+			"speakHook":{
+				"enabled":false,
+				"keywords":["Attention","Alerte","Avertissement","Warning","Alert","Erreur","le niveau"],
+				"tone":"alert",
+				"title":"Avatar",
+				"phoneLabel":"Iphone de David"
+			},
+			"rules":{
+				"send":["(envoie|send|notifie|notifie moi) *"],
+				"test":["test ntfy","test notification","teste la notification"]
+			}
+		}
+	}
+}
