@@ -5,10 +5,6 @@ import url   from 'node:url';
 
 const __dirname = url.fileURLToPath(new URL('.', import.meta.url));
 
-// ─── Configuration par défaut ─────────────────────────────────────────────────
-const DEFAULT_SERVER = 'https://ntfy.sh';
-const DEFAULT_TOPIC  = 'nezumineko-avatar';
-
 // ─── Priorités ntfy selon le ton ─────────────────────────────────────────────
 // https://docs.ntfy.sh/publish/#message-priority
 const TONE_PRIORITY = {
